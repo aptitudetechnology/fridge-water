@@ -9,3 +9,5 @@ node_modules/
 # Saved web pages (copyright belongs to the authors; keep out of the repo)
 sources/*.html
 sources/*_files/
+# Downloaded full texts of papers (reading copies; keep out of the repo)
+sources/biofilm-taste/

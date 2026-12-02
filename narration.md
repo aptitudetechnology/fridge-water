@@ -100,7 +100,67 @@ What's solid. Far more bacteria, and no chlorine, in ten homes.
 
 What it can't show. It's ten homes, one city, one filter type, and one morning. Nobody's health was measured. And nothing yet, on bad breath.
 
-## 4. The fridge isn't sterile
+## 4. Biofilms and taste
+
+Picture the inside of a water line. The water looks clean, but it always carries a few microbes.
+
+Some of them stick to the wall and build a slime layer. That slime is a biofilm.
+
+Biofilms grow best where the water sits still, there's no chlorine, it's warm, and there's a lot of wall for a little water.
+
+And bits of biofilm can break off and travel with the water to the tap.
+
+### 4b. Chemicals with a smell
+
+Microbes in a biofilm make chemicals. Some of them have a strong smell.
+
+Geosmin and a compound called two M I B smell earthy and musty. Actinomycetes, algae and fungi make them. Sulfur bacteria can make a sulfur smell.
+
+Our noses are very sensitive to these. Geosmin can be noticed at about four nanograms per litre. That's roughly ten milligrams in an Olympic swimming pool.
+
+All of this comes from studies of pipes, treatment plants and plumbing. Not one of them is about a fridge dispenser.
+
+### 4c. Time and temperature in a pilot system
+
+Researchers built a pilot water system in a lab and let biofilm grow in it.
+
+An older biofilm, five months against two weeks, made ten to thirty times more of an odour compound.
+
+Warmer water did too. At twenty-four degrees it made two to four times more than at sixteen.
+
+But the researchers added the starting chemical themselves, and only a tiny fraction became odour. This was a pilot system, not a home or a dispenser.
+
+### 4d. Night, morning, flush
+
+Overnight, nobody runs the tap. The water in the pipes sits still.
+
+In one study of ten houses, microbe counts in that first water were up to five hundred and eighty times higher than in flushed water.
+
+Flushing for a few minutes brought them back down. Two to ten minutes, depending on the house.
+
+Carbon filters showed the same pattern on a smaller scale. A little higher after a night, then lower than the incoming water after a two minute flush.
+
+### 4e. What taste can and cannot tell you
+
+Taste is already how most people notice a problem. A review reports that up to eighty percent of complaints to water utilities are about taste, odour or colour.
+
+So it's plausible that a change in taste can flag something growing in the pipes. That could help with any drinking water, not just a fridge.
+
+But taste has limits. A worn filter or plastic tubing can change it too. We adapt to slow changes. And only some microbes make a taste at all.
+
+We found no study that checks how well taste predicts a biofilm. That's untested. A change in taste is a reason to look, not a diagnosis.
+
+### 4f. A fridge, a filter, some tubing, a question
+
+A fridge dispenser has the things a biofilm likes. A filter, plastic tubing, and water that sits.
+
+A 2019 lab study of a dispenser found bacteria rising from almost none to twenty thousand per millilitre. Silicone tubing held the most biofilm.
+
+A 2024 study of ten homes found mycobacteria thousands of times higher in dispenser water than in the tap feeding it. But nobody has measured taste in a fridge dispenser.
+
+Still, if taste can flag a biofilm in pipes, the same check might help anywhere water sits. That's plausible, and it's untested.
+
+## 5. The fridge isn't sterile
 
 A fridge isn't a sterile box. It's a cold, damp place where food sits. And food spoils.
 
@@ -112,7 +172,7 @@ Add a slow leak. A drip at a joint. A damp tray. A film of water on a shelf. Moi
 
 In a 2013 industry study, the water and ice dispensers had concerning levels of yeast and mould. That doesn't prove harm. It tells us where to look.
 
-### 4b. One fridge, one incident
+### 5b. One fridge, one incident
 
 In our own house, a forgotten quarter slice of watermelon, wrapped in cling wrap, went putrid. Top left of the fridge. Where nobody looks.
 
@@ -120,7 +180,7 @@ That's one fridge, and one incident. And it isn't evidence.
 
 But anyone who works in food safety knows that spoiled food can foul what's near it. We just haven't asked how near the water is.
 
-## 5. Six months
+## 6. Six months
 
 Now add a bad afternoon. A storm cuts the power. The compressor stops. And the water in the line drifts toward room temperature.
 
@@ -134,7 +194,7 @@ That's the corner of the kitchen the light doesn't reach. Next. What happens ins
 
 # Act II: The body, and what we know
 
-## 6. Down the hatch
+## 7. Down the hatch
 
 So what happens when you swallow it? Stomach acid kills many of the cells. Though not all. Because water passes through quickly, and dilutes it.
 
@@ -146,7 +206,7 @@ And passing through isn't the whole story. A 2022 study followed one person who 
 
 DNA from one tap-water bacterium was still in their stool, after two weeks on bottled water. One person. One species. But it shows the door isn't shut.
 
-## 7. When the guard is down
+## 8. When the guard is down
 
 Now take away part of the immune system. And the odds change.
 
@@ -154,7 +214,7 @@ Opportunistic organisms, such as Pseudomonas, are the ones clinicians worry abou
 
 That risk is the clearest. Our hypothesis is that healthy people pay a quieter price, over years. That part is untested. And it's what this project is about.
 
-## 8. Bad breath, mapped
+## 9. Bad breath, mapped
 
 There's a symptom people expect to hear about, right about now. Bad breath. Our hypothesis is that it's one of the first signs.
 
@@ -168,7 +228,7 @@ Gut hydrogen sulfide can also reach the breath, through the blood. And we think 
 
 Three routes. All plausible. None yet measured in fridge water. We stand by the hypothesis. And the research can settle it.
 
-### 8b. How it could happen
+### 9b. How it could happen
 
 Here's the hypothesis, step by step. Fridge water carries far more bacteria than the tap. And bacteria in plumbing can make hydrogen sulfide, the rotten-egg gas. Drink it, and some of that gas can come straight back out, through your mouth and nose.
 
@@ -178,7 +238,7 @@ Then the gut. Swallowed bacteria that settle there can make hydrogen sulfide too
 
 Each step is plausible. None has yet been tested for bad breath. That's what the research is for.
 
-## 9. Three kinds of knowing
+## 10. Three kinds of knowing
 
 So what do we actually know? Let's be disciplined. Because this is where videos like this one go wrong.
 
@@ -192,7 +252,7 @@ And in a 1991 study of household filter tanks, families with higher bacterial co
 
 Untested. What years of drinking from an ageing dispenser do to a healthy person. No direct study, that we could find. That's where our hypothesis lives.
 
-## 10. Ageing, and a possible extra load
+## 11. Ageing, and a possible extra load
 
 Everyone ages. Cells pick up damage. Inflammation creeps up. And the gut's community of microbes slowly shifts. That's the normal load, and it's documented.
 
@@ -204,7 +264,7 @@ No study has measured that whole chain, though some pieces have been studied. If
 
 # Act III: The human cost, and why it's so hard to see
 
-## 11. A life, step by step
+## 12. A life, step by step
 
 Now follow the same person through the years. And label each link as we go.
 
@@ -218,7 +278,7 @@ At thirty, the next link is real, whatever the cause. They're mistaken for a hea
 
 At thirty-four. Cheap rentals. Damp, and mould. A separate risk of its own. The first links are untested. The human cost is real.
 
-## 12. The interview
+## 13. The interview
 
 Now picture the interview. They're qualified. And they've prepared for weeks.
 
@@ -228,7 +288,7 @@ The email comes a few days later. Thank you for your time. They never find out w
 
 Whatever the cause, the cost to a career is real.
 
-## 13. The party
+## 14. The party
 
 Then, a birthday party. A group is laughing, and they're glad to have been invited.
 
@@ -238,7 +298,7 @@ Nobody means to be cruel. It's a reflex. But when it happens again, and again, i
 
 The cause doesn't have to be proven, for the loneliness to be real.
 
-## 14. Nobody believes them
+## 15. Nobody believes them
 
 Then comes the conversation. Someone asks, kindly enough. How much do you drink?
 
@@ -248,7 +308,7 @@ A leaflet about help for drinking slides across the desk.
 
 A flushed, puffy face has many causes. And a face can't prove a drinking habit. But once someone has decided, the truth is hard to get across.
 
-## 15. The damp rental
+## 16. The damp rental
 
 And the rent they can afford is a damp rental. Condensation on the windows. And mould in the corner, that comes back every time it's cleaned.
 
@@ -256,7 +316,7 @@ Health agencies link damp and mould to coughs, wheeze and asthma. It's a risk of
 
 So now there are two exposures. And one tired person, who can't tell which is doing what. That's why we measure.
 
-## 16. The health halo
+## 17. The health halo
 
 When someone feels unwell for a long time, the doctor audits the usual suspects. Alcohol. Smoking. Diet. Stress.
 
@@ -266,7 +326,7 @@ In medicine, water has a halo. That isn't a criticism of doctors. It's how a hal
 
 We're not claiming the fridge causes those symptoms. We're saying that if it did, the system, as it's built, would be unlikely to notice.
 
-## 17. The shrug
+## 18. The shrug
 
 Some people won't be moved. And that's all right. Each of these reactions has a grain of truth.
 
@@ -276,7 +336,7 @@ A filter? You're spoiled. But this isn't luxury versus none. It's whether the la
 
 Just companies making a buck? Sometimes. We're not selling anything. And the first advice is free. The evidence can stay on the table, either way.
 
-## 18. The streetlight
+## 19. The streetlight
 
 There's an old story. Someone's searching for their keys under a streetlight. Not because that's where they dropped them. Because that's where the light is.
 
@@ -288,7 +348,7 @@ Environmental microbiology is a technical field. Hospitals have rules for it. Bu
 
 No evidence isn't the same as evidence of no harm. It's missing light. And the only way to fix that, is to measure.
 
-## 19. The matrix
+## 20. The matrix
 
 So why hasn't this been engineered out? Because each player is making a sensible choice. And the sum isn't sensible at all.
 
@@ -300,7 +360,7 @@ The maker keeps its margin. The buyer gets convenience. The doctor sees nothing 
 
 Notice the question mark. The cost to you isn't zero. It's unknown. The missing data isn't an accident. It's the equilibrium.
 
-## 20. The people who see it
+## 21. The people who see it
 
 The people closest to this may already know. At least one filter company warns that bacteria can grow in an old fridge filter. And in the dispenser behind it.
 
@@ -312,7 +372,7 @@ Field experience sits at the bottom of the evidence ladder. Not proof. But a ver
 
 # Act IV: Lighting the corner
 
-## 21. The dish
+## 22. The dish
 
 On one side, an advert. Ice on tap. Cold water, instantly. On the other, a plate of agar, with whatever the water carries, growing on it.
 
@@ -320,7 +380,7 @@ One is a promise. The other is a measurement. Neither needs anyone's opinion.
 
 That's the rule for the rest of this video. Data over assumptions. Ours included.
 
-## 22. The test
+## 23. The test
 
 Here's the part that's more satisfying than speculating. This hypothesis is cheap to test.
 
@@ -330,7 +390,7 @@ Test the chlorine in each, and plate the water. If the fridge isn't far above th
 
 The first plates are still growing. So there are no results here, yet.
 
-### 22b. ATP: how it works
+### 23b. ATP: how it works
 
 Here's how an ATP test works. Every living cell carries a molecule called ATP. Its energy currency.
 
@@ -340,7 +400,7 @@ The ATP meets an enzyme from fireflies, and makes a flash of light. A handheld m
 
 More living material means more light. It tells you how much. Not which bacteria. And not whether they're harmful.
 
-### 22c. ATP: why concentrate
+### 23c. ATP: why concentrate
 
 The catch is sensitivity. Tap water holds very little ATP. So a handheld meter, reading it directly, may see nothing.
 
@@ -350,7 +410,7 @@ By our arithmetic, that packs about a thousand times more ATP into the reading. 
 
 In practice, losses and kit background take some of that back. So the kit has to be checked. And until it is, it's untested.
 
-### 22d. ATP: reading and checking it
+### 23d. ATP: reading and checking it
 
 When you read it, always run a blank. A sealed bottle. The blank sets the floor.
 
@@ -360,7 +420,7 @@ Then, the part that matters. Run plates and ATP on the same samples, in many hom
 
 If they agree, ATP becomes a quick screen. If not, we say so. Until then, it's untested.
 
-## 23. How we would find out
+## 24. How we would find out
 
 The gaps in this story aren't proof that nothing is there. They're research that hasn't been done. Here's how it could be.
 
@@ -378,7 +438,7 @@ Every claim stays labelled until it has been measured. And every result, good or
 
 Every step can say no. That's the point. Decide the rules first. Publish either way. And the dark corner gets a little less dark.
 
-## 24. What the research will decide
+## 25. What the research will decide
 
 Some of this is now measured. A fridge filter takes the chlorine out at the last step. And in ten homes, the water that came out had thousands of times more bacteria.
 
@@ -386,7 +446,7 @@ What isn't known is the part that matters most. Whether, over years, that change
 
 Whatever the research shows, we'll publish it. A clean result tells us where not to look. A positive one tells us where to act.
 
-## 25. What you can do
+## 26. What you can do
 
 So what can you do now? Start simple. Cold tap water, in a clean jug or bottle.
 
