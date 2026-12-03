@@ -11,3 +11,5 @@ sources/*.html
 sources/*_files/
 # Downloaded full texts of papers (reading copies; keep out of the repo)
 sources/biofilm-taste/
+# Rendered videos (large; regenerate with video_tools/make_video.py)
+*.mp4
