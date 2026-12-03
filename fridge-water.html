@@ -772,18 +772,18 @@ function kitchenScene(p, t) {
     for (let i = 0; i < 3; i++) { const yy = 100 + i * 5 + Math.round(wob); p.dot(168 + (i % 2) * 2, yy); p.dot(170 + (i % 2) * 2, yy + 1); p.dot(172 + (i % 2) * 2, yy); }
     if (sick > 0.6) { p.fill(88, 132, 144, 9, p.paper); ctext(p, "ILLUSTRATION: HE FEELS A BIT SICK", 160, 134, 1); }
   }
-  if (u >= 8 && t !== null) {
-    p.box(30, 30, 260, 112, p.paper); p.fill(30, 30, 260, 13, p.ink); ctext(p, "MEASURED, TEN HOMES, 2024", 160, 34, 1, p.paper);
-    ctext(p, "FRIDGE WATER CARRIED THOUSANDS OF TIMES", 160, 48); ctext(p, "MORE BACTERIA THAN THE TAP, WITH NO CHLORINE.", 160, 57);
+  if (u >= 8 && t !== null) {                                    // the cards use double-size lettering so they read on a phone
+    p.box(6, 10, 308, 156, p.paper); p.fill(6, 10, 308, 15, p.ink); ctext(p, "MEASURED, TEN HOMES, 2024", 160, 13, 2, p.paper);
+    ["FRIDGE WATER CARRIED THOUSANDS OF", "TIMES MORE BACTERIA THAN THE TAP,", "WITH NO CHLORINE."].forEach((l, i) => ctext(p, l, 160, 29 + i * 13, 2));
     if (u >= 9.6) {
-      p.fill(30, 67, 260, 13, p.ink); ctext(p, "OUR HYPOTHESIS", 160, 71, 1, p.paper);
-      ctext(p, "OVER YEARS THAT HARMS PEOPLE.", 160, 85); ctext(p, "BAD BREATH MAY BE AN EARLY SIGN.", 160, 94);
+      p.fill(6, 68, 308, 15, p.ink); ctext(p, "OUR HYPOTHESIS", 160, 71, 2, p.paper);
+      ctext(p, "OVER YEARS THAT HARMS PEOPLE.", 160, 87, 2); ctext(p, "BAD BREATH MAY BE AN EARLY SIGN.", 160, 100, 2);
     }
     if (u >= 11) {
-      ctext(p, "EVERY CLAIM GETS ONE OF FIVE LABELS", 160, 104);
+      ctext(p, "EVERY CLAIM GETS ONE OF FIVE LABELS", 160, 115, 2);
       [["ESTABLISHED", 0], ["PLAUSIBLE", 1], ["UNTESTED", 2], ["ANECDOTE", 3], ["REAL", 4]].forEach(([l, i]) => {
-        const row = i < 3 ? 0 : 1, n = row ? 2 : 3, k = row ? i - 3 : i, w = 78, x = 160 - (n * w + (n - 1) * 6) / 2 + k * (w + 6), y = 113 + row * 14;
-        if (COLOUR) { p.box(x, y, w, 12, LC[l]); ctext(p, l, x + w / 2, y + 3, 1, l === "REAL" ? p.paper : p.ink); } else { p.box(x, y, w, 12, i === 2 ? P.g12 : p.paper); p.fill(x + 2, y + 2, w - 4, 8, p.paper); ctext(p, l, x + w / 2, y + 3); }
+        const row = i < 3 ? 0 : 1, n = row ? 2 : 3, k = row ? i - 3 : i, w = 96, x = 160 - (n * w + (n - 1) * 4) / 2 + k * (w + 4), y = 129 + row * 18;
+        if (COLOUR) { p.box(x, y, w, 16, LC[l]); ctext(p, l, x + w / 2, y + 3, 2, l === "REAL" ? p.paper : p.ink); } else { p.box(x, y, w, 16, i === 2 ? P.g12 : p.paper); p.fill(x + 2, y + 2, w - 4, 12, p.paper); ctext(p, l, x + w / 2, y + 3, 2); }
       });
     }
   }
@@ -871,7 +871,7 @@ function nightScene(p, t) {
     p.line(92, Math.round(top(92)), 92, 127, ink); p.line(97, Math.round(top(97)), 97, 127, ink);   // the turned-down edge of the sheet
     for (let i = 0; i < 3; i++) { const ph = (T * 1.1 + i * 0.33) % 1; p.fill(hx - 6 + i * 6, hy - 14 - 3 * (i % 2) + Math.round(ph * 4), 2, 3, paper); p.dot(hx - 6 + i * 6, hy - 15 - 3 * (i % 2) + Math.round(ph * 4), paper); }   // sweat, just above the head
     if (Math.floor(T * 4) % 2 === 0) for (let i = 0; i < 2; i++) { const bx = M[0] - 8 + i * 14, by = M[1] - 22; p.line(bx, by, bx + 4, by + 5); p.line(bx + 4, by + 5, bx, by + 8); p.line(bx, by + 8, bx + 4, by + 13); }   // pain at the stomach
-    if (Math.floor(T * 2) % 3 !== 2) { const txt = ["UHH", "OW", "UGH", "OHH"][Math.floor(T / 2) % 4], bx = hx + 12, by = Math.max(76, hy - 26); p.box(bx, by, p.tw(txt) + 8, 12, paper); p.text(txt, bx + 4, by + 4); }
+    if (Math.floor(T * 2) % 3 !== 2) { const txt = ["UHH", "OW", "UGH", "OHH"][Math.floor(T / 2) % 4], bx = hx + 12, by = Math.max(70, hy - 30); p.box(bx, by, p.tw(txt, 2) + 8, 18, paper); p.text(txt, bx + 4, by + 4, 2); }
   }
 }
 function fillPoly(p, pts, col) {   // fill a convex shape, a row of pixels at a time
@@ -2179,11 +2179,11 @@ function spoutscene(p, t) {
   for (let i = 0; i < Math.floor(clamp((g - 0.55) / 0.45) * 70); i++) { const x = 70 + rnd(i + 400) * 120; p.line(x, 128, x + (rnd(i + 440) - 0.5) * 7, 122 - rnd(i + 450) * 9, col(MAC16.D, p.ink)); }
   if (T >= 14) for (let i = 0; i < 4; i++) { const a = (T * 5 + i * 11) % 40, y = 124 - a; if (y > 46) wisp(p, 76 + i * 34 + Math.sin(a / 5) * 3, y); }
   // labels, the day counter, the evidence tags
-  if (T >= 8) { swLbl(p, "SPOUT RIM", 82, 62); p.line(100, 64, 116, 70); swLbl(p, T >= 28 ? "PADDLE: NOT TREATED" : "PADDLE", T >= 28 ? 196 : 184, 100); p.line(T >= 28 ? 160 : 166, 100, 162, 100); }
+  if (T >= 8) { swLbl(p, "SPOUT RIM", 82, 62); p.line(100, 64, 116, 70); swLbl(p, "PADDLE", 184, 100); p.line(166, 100, 162, 100); if (T >= 28) swLbl(p, "NOT TREATED", 190, 110); }
   swLbl(p, T >= 28 ? "TRAY: NOT TREATED" : "DRIP TRAY", 130, 150);
   if (T >= 6) { p.box(216, 18, 98, 26, p.paper); ctext(p, "DAY " + Math.round(g * 30), 265, 22, 2); ctext(p, "OF DAILY USE", 265, 36); }
   const tag = (y, h, name, lines) => { p.box(216, y, 98, h, p.paper); p.fill(216, y, 98, 11, COLOUR ? LC[name] : p.ink); ctext(p, name, 265, y + 3, 1, COLOUR ? p.ink : p.paper); lines.forEach((l, i) => p.text(l, 220, y + 16 + i * 8)); };
-  if (T >= 12) tag(50, 44, "PLAUSIBLE", ["NSF 2013, SITE NOT STATED", "HOSPITAL ICE MACHINE", "NOT A HOME STUDY"]);
+  if (T >= 12) tag(50, 44, "PLAUSIBLE", ["NSF 2013: NO SITE GIVEN", "HOSPITAL ICE MACHINE", "NOT A HOME STUDY"]);
   if (T >= 24) tag(102, 52, "UNTESTED", ["UV AT THE NOZZLE:", "THE MAKERS' CLAIM.", "NOT TESTED BY US."]);
   // the UV light: it reaches the tip, and nothing behind it
   if (T >= 23) {
@@ -2535,7 +2535,7 @@ const CUES = {
   firstglass: [[30, 0.0, () => pop(280)], [30, 4.99, () => tone(330, 0, 0.5, "triangle", 0.3, 260)], [30, 13.42, () => ding(440)], [30, 19.13, () => ding(523)]],
   tastewarn: [[40, 0.0, () => pop(280)], [40, 10.35, () => tone(330, 0, 0.5, "triangle", 0.3, 260)], [40, 18.54, () => ding(440)], [40, 28.45, () => ding(523)]],
   dispq: [[39, 0.0, () => pop(280)], [39, 6.95, () => tone(330, 0, 0.5, "triangle", 0.3, 260)], [39, 17.06, () => ding(440)], [39, 27.81, () => ding(523)]],
-  kitchen: [[12, 1, () => { paddle(); pour(2.1, 0.05); }], [12, 3.2, () => noise(0, 0.5, 400, 0.8, 0.12, 900)], [12, 3.55, () => REC.sip ? rec("sip", 0, 1, 0.5) : tone(1800, 0, 0.05, "triangle", 0.22, 1500)], [12, 4.5, () => gulp(0)], [12, 4.8, () => gulp(0)], [12, 5.1, () => gulp(0)], [12, 5.4, () => ahh(0)], [12, 6.0, () => groan(1.1, 0.55)], [12, 6.4, setDown], [12, 7.0, () => queasy(0)],
+  kitchen: [[12, 1, (k = 1) => { paddle(); pour(2.1 / k, 0.05); }], [12, 3.2, () => noise(0, 0.5, 400, 0.8, 0.12, 900)], [12, 3.55, () => REC.sip ? rec("sip", 0, 1, 0.5) : tone(1800, 0, 0.05, "triangle", 0.22, 1500)], [12, 4.5, () => gulp(0)], [12, 4.8, () => gulp(0)], [12, 5.1, () => gulp(0)], [12, 5.4, () => ahh(0)], [12, 6.0, () => groan(1.1, 0.55)], [12, 6.4, setDown], [12, 7.0, () => queasy(0)],
     [12, 8.05, () => { tone(659, 0, 0.9, "sine", 0.3); tone(988, 0.12, 1.1, "sine", 0.2); }], [12, 11, LEGEND]],
   months: [6, 12, 17].map(m => [22, m - 0.5, powerDown]).concat([[22, 0.05, () => ding(660)], [22, 20.2, () => lab("untested")]]),
   swansonstudy: [...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => [25, 0.5 + i * 0.4, () => pop(300 + i * 18)]), [25, 5.6, () => ding(440)], [25, 6.3, () => pop(520)], [25, 7.5, () => pop(560)], [25, 8.7, () => pop(600)], [25, 10.2, paddle], [25, 11.5, () => pour(3, 0)], [25, 14.6, () => tone(660, 0, 0.3, "triangle", 0.25)], [25, 17.1, () => ding(659)], [25, 17.7, () => pop(420)], [25, 19.7, () => pop(480)], [25, 21.7, () => pop(540)]],
@@ -2597,7 +2597,7 @@ const CUES = {
 function playCues(f, prev, T) {
   for (const [per, at, fn] of CUES[f.cv.dataset.scene] || []) {
     const a = prev % per, b = T % per;
-    if (b >= a ? a < at && at <= b : at > a || at <= b) fn();
+    if (b >= a ? a < at && at <= b : at > a || at <= b) fn(f.seg && f.cv.dataset.scene === "kitchen" ? f.seg.k : undefined);
   }
 }
 soundBox.addEventListener("change", () => { if (soundBox.checked) audio(); else if (ac) ac.suspend(); });
@@ -2621,7 +2621,7 @@ if (!reduce && "IntersectionObserver" in window) {
     const seen = figs.filter(f => f.vis), lead = seen.reduce((a, f) => (!a || f.ratio > a.ratio ? f : a), null);
     for (const f of seen) {
       if (f.t0 === null) f.t0 = now;
-      const T = f.seg ? Math.min(f.seg.a + (now - f.seg.t0) / 1000, f.seg.b) : (now - f.t0) / 1000;
+      const T = f.seg ? segTime(f.seg, now) : (now - f.t0) / 1000;
       drawAt(f, T);
       if (f === lead && audio()) { setBed(ACT_OF[f.cv.dataset.scene] || null); if (f.pt !== null) playCues(f, f.pt, T); f.pt = T; } else f.pt = null;
     }
@@ -2950,7 +2950,7 @@ if (speech) speechSynthesis.addEventListener("voiceschanged", showLangNote);
 showLangNote();
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let cur = null;
-function say(line, src, tag) {
+function say(line, src, tag, onDur) {
   return new Promise(res => {
     const cjk = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0e00-\u0e7f]/.test(line);
     const est = Math.max(1800, cjk ? line.length * 230 : line.split(/\s+/).length * 420);
@@ -2967,6 +2967,7 @@ function say(line, src, tag) {
     };
     if (tag && !src) { speak(); return; }
     const a = new Audio(src); a.volume = 0.7; cur = a;
+    if (onDur) a.onloadedmetadata = () => { if (isFinite(a.duration) && a.duration > 0) onDur(a.duration); };
     let over = false;
     const fallback = () => { if (!over) { over = true; speak(); } };
     a.onended = () => { if (!over) { over = true; res(); } };
@@ -2974,7 +2975,15 @@ function say(line, src, tag) {
     a.play().catch(fallback);
   });
 }
-function releaseSeg(f) { if (!f.seg) return; const T = Math.min(f.seg.a + (performance.now() - f.seg.t0) / 1000, f.seg.b); f.t0 = performance.now() - T * 1000; f.seg = null; f.pt = null; }
+// The picture follows the voice, whatever voice or language is playing. Most pictures run in real time between their SYNC
+// marks, and slow down when a line is longer than its window so they never sit frozen. The two below instead stretch or
+// squeeze one [from, to] piece of the scene clock to fill each line. Print frames still use SYNC.
+const VOICE_FIT = {
+  kitchen: [[0, 4.4], [0.95, 5.4], [5.38, 7.98], [8, 9.55], [9.58, 10.95], [10.98, 11.95]],   // pour and lift; pour and drink again; set down, queasy; then the three cards
+  breathpath: [[0, 14.85], [14.9, 23.15], [23.2, 35.95], [36, 42.45]]
+};
+const segTime = (s, now) => Math.min(s.a + (now - s.t0) / 1000 * (s.k || 1), s.b);
+function releaseSeg(f) { if (!f.seg) return; const T = segTime(f.seg, performance.now()); f.t0 = performance.now() - T * 1000; f.seg = null; f.pt = null; }
 function stopNarration() { figs.forEach(releaseSeg); duck(false); token++; if (speech) speechSynthesis.cancel(); if (cur) { const c = cur; cur = null; c.pause(); c.dispatchEvent(new Event("ended")); } figs.forEach(g => { g.btn.textContent = "▶ Narrate"; }); }
 async function narrate(f) {
   stopNarration(); const my = token; duck(true);
@@ -2986,8 +2995,12 @@ async function narrate(f) {
     const tr = LANG !== "en" && I18N[LANG] && I18N[LANG][scene] && I18N[LANG][scene][i];
     f.txt.textContent = tr || line; f.txt.lang = tr ? langInfo(LANG)[1] : "en"; f.txt.dir = tr && RTL.has(LANG) ? "rtl" : "ltr";
     const sy = SYNC[scene];
-    if (sy) { f.seg = { a: sy[i], b: sy[i + 1] - 0.05, t0: performance.now() }; f.pt = null; }
-    await say(tr || line, tr ? (RECORDED[LANG] ? `audio-${LANG}/${scene}-${i}.ogg?v=${AUDIO_VERSION}` : null) : `audio/${scene}-${i}.ogg?v=${AUDIO_VERSION}`, tr ? langInfo(LANG)[1] : null);
+    const fit = VOICE_FIT[scene] && VOICE_FIT[scene][i];
+    const seg = fit ? { a: fit[0], b: fit[1] } : sy ? { a: sy[i], b: sy[i + 1] - 0.05 } : null;
+    const pace = d => { seg.k = fit ? (seg.b - seg.a) / d : Math.min(1, (sy[i + 1] - sy[i]) / d); };
+    if (seg) { pace(Math.max(1.8, (tr || line).split(/\s+/).length * 0.42)); seg.t0 = performance.now(); f.seg = seg; f.pt = null; }   // a first guess at the line's length
+    const onDur = seg ? d => { pace(d); seg.t0 = performance.now(); } : null;   // the real length, once the audio reports it
+    await say(tr || line, tr ? (RECORDED[LANG] ? `audio-${LANG}/${scene}-${i}.ogg?v=${AUDIO_VERSION}` : null) : `audio/${scene}-${i}.ogg?v=${AUDIO_VERSION}`, tr ? langInfo(LANG)[1] : null, onDur);
     if (my !== token) return false;
     await sleep(300);
   }
