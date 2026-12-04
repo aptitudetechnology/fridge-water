@@ -18,6 +18,7 @@ The video files themselves are not kept in the repository (`*.mp4` is git-ignore
 ```
 python video_tools/make_video.py out.mp4 /path/to/workdir               # the whole tour (about 26 minutes of video; about 15 minutes to make)
 python video_tools/make_video.py out.mp4 /path/to/workdir night spout   # only some pictures
+python video_tools/make_video.py out.mp4 /path/to/workdir $(cat video_tools/short-cut.txt)   # the short version (under 15 minutes)
 STILLS=1 python video_tools/make_video.py out.mp4 /path/to/workdir      # one frame per line, in workdir/frames, to check layout
 ```
 

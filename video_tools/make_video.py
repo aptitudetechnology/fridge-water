@@ -2,6 +2,7 @@
 
     python make_video.py OUT.mp4 WORKDIR              the whole tour
     python make_video.py OUT.mp4 WORKDIR night spout  only these pictures (data-scene names)
+    python make_video.py OUT.mp4 WORKDIR tiers:0,1,5  only those narration lines of a picture (0 = first)
     STILLS=1 python make_video.py OUT.mp4 WORKDIR     one frame per narration line, to check layout
 
 See README.md in this folder."""
@@ -25,11 +26,21 @@ for m in re.finditer(r'<div class="wrap act"><div class="card-no">(?P<an>[^<]*)<
     else:
         k = m['k']; KEYS.append(k); TITLES[k] = sec
         if act: ACTS[k] = act; act = None
-ONLY = sys.argv[3:]
+ONLY, LINES = [], {}                        # "tiers" is a whole picture; "tiers:0,1,5" is only those narration lines (0 = first)
+for a in sys.argv[3:]:
+    k, _, lines_ = a.partition(':')
+    ONLY.append(k)
+    if lines_: LINES[k] = {int(x) for x in lines_.split(',')}
 if ONLY:
     unknown = [k for k in ONLY if k not in KEYS]
     if unknown: sys.exit(f'no such picture: {unknown}; choose from {KEYS}')
-    KEYS = [k for k in KEYS if k in ONLY]; ACTS = {k: v for k, v in ACTS.items() if k in KEYS}
+    cur, byk = None, {}
+    for k in KEYS: cur = ACTS.get(k, cur); byk[k] = cur
+    KEYS = [k for k in KEYS if k in ONLY]
+    ACTS, seen_acts = {}, set()
+    for k in KEYS:                                   # each act's card goes before its first picture that is in the cut
+        if byk[k] and byk[k] not in seen_acts: ACTS[k] = byk[k]; seen_acts.add(byk[k])
+    TITLES = {k: v.split(': ', 1)[-1] for k, v in TITLES.items()}   # no scene numbers: a cut would show gaps
 
 # ---- audio first: its line lengths set the timeline
 def load48(path):
@@ -51,6 +62,7 @@ for k in KEYS:
     if k in ACTS:
         cards.append(dict(start=t - 0.4, end=t - 0.4 + ACTCARD, no=ACTS[k][0], title=ACTS[k][1])); t += ACTCARD
     for i, c in enumerate(clips[k]):
+        if k in LINES and i not in LINES[k]: continue
         d = len(c) / RATE
         timeline.append(dict(key=k, i=i, start=t, dur=d)); audio_at.append((t, c)); t += d + GAP
     t += BETWEEN
@@ -280,7 +292,7 @@ open(os.path.splitext(OUT)[0] + '.srt', 'w', encoding='utf-8').write(''.join(
 marks, last = [], None
 for e in timeline:
     if TITLES[e['key']] != last:
-        last = TITLES[e['key']]; at = 0 if not marks else e['start']; marks.append('%d:%02d %s' % (at // 60, at % 60, last.split(': ', 1)[1]))
+        last = TITLES[e['key']]; at = 0 if not marks else e['start']; marks.append('%d:%02d %s' % (at // 60, at % 60, last.split(': ', 1)[-1]))
 open(os.path.splitext(OUT)[0] + '.chapters.txt', 'w', encoding='utf-8').write('\n'.join(marks) + '\n')
 json.dump(dict(timeline=timeline, cards=cards, endStart=end_start, total=total), open(WORK + '/timeline.json', 'w'), indent=1)
 print('wrote', OUT, os.path.getsize(OUT), 'bytes', flush=True)
